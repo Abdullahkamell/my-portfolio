@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdullah Kamel | AI Engineer Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #0a192f;
+            --secondary-color: #64ffda;
+            --text-color: #8892b0;
+            --heading-color: #ccd6f6;
+            --bg-color: #0a192f;
+            --card-bg: #112240;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            line-height: 1.7;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 0;
+        }
+
+        .profile-img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 3px solid var(--secondary-color);
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+
+        h1 {
+            color: var(--heading-color);
+            font-size: 3rem;
+            margin: 10px 0;
+        }
+
+        .subtitle {
+            color: var(--secondary-color);
+            font-size: 1.3rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+
+        section {
+            margin-bottom: 100px;
+        }
+
+        h2 {
+            color: var(--heading-color);
+            font-size: 1.8rem;
+            border-bottom: 1px solid var(--card-bg);
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+        }
+
+        h2::after {
+            content: "";
+            display: block;
+            width: 200px;
+            height: 1px;
+            background: var(--card-bg);
+            margin-left: 20px;
+        }
+
+        .highlight {
+            color: var(--secondary-color);
+        }
+
+        /* About Me Section */
+        .about-content {
+            font-size: 1.1rem;
+        }
+
+        /* Services / How Can I Help You Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .service-box {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 3px solid var(--secondary-color);
+        }
+
+        .service-box h4 {
+            color: var(--heading-color);
+            margin-top: 0;
+        }
+
+        /* Skills */
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill-tag {
+            background: rgba(100, 255, 218, 0.1);
+            color: var(--secondary-color);
+            padding: 6px 16px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            border: 1px solid var(--secondary-color);
+        }
+
+        /* Projects */
+        .project-card {
+            background: var(--card-bg);
+            padding: 35px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px -15px rgba(2, 12, 27, 0.7);
+        }
+
+        .project-card h3 {
+            color: var(--heading-color);
+            margin-top: 0;
+        }
+
+        .btn {
+            display: inline-block;
+            color: var(--secondary-color);
+            text-decoration: none;
+            border: 1px solid var(--secondary-color);
+            padding: 12px 24px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: rgba(100, 255, 218, 0.1);
+        }
+
+        /* Contact Section */
+        .contact-box {
+            text-align: center;
+            padding: 40px;
+            background: var(--card-bg);
+            border-radius: 10px;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+            font-size: 2rem;
+        }
+
+        .contact-links a {
+            color: var(--heading-color);
+            transition: 0.3s;
+        }
+
+        .contact-links a:hover {
+            color: var(--secondary-color);
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <img src="profile.jpg" alt="Abdullah Kamel" class="profile-img">
+            <h1>Abdullah Kamel</h1>
+            <p class="subtitle">AI & Machine Learning Engineer</p>
+        </header>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>Hello! I am <span class="highlight">Abdullah</span>, an AI Engineer passionate about building intelligent systems that solve complex problems. With a deep foundation in <span class="highlight">Python Mastery</span> and a background in Information Technology, I specialize in creating data-driven solutions and autonomous systems.</p>
+                <p>My journey is driven by a constant pursuit of excellence, evidenced by my <span class="highlight">HackerRank 5-Star Gold Badge</span> and my training at the Digital Egypt Pioneers Initiative (DEPI). I bridge the gap between software logic and hardware intelligence.</p>
+            </div>
+        </section>
+
+        <section id="help">
+            <h2>How Can I Help You?</h2>
+            <div class="services-grid">
+                <div class="service-box">
+                    <h4>Predictive Analytics</h4>
+                    <p>I can help you build robust Machine Learning models to analyze historical data and predict future trends with high accuracy.</p>
+                </div>
+                <div class="service-box">
+                    <h4>Computer Vision Solutions</h4>
+                    <p>Leveraging OpenCV and Deep Learning, I develop systems for real-time object detection, face recognition, and visual automation.</p>
+                </div>
+                <div class="service-box">
+                    <h4>Data Visualization</h4>
+                    <p>I transform raw, complex datasets into clear, interactive visual dashboards that facilitate data-driven decision making.</p>
+                </div>
+                <div class="service-box">
+                    <h4>Smart Systems Integration</h4>
+                    <p>Experienced in connecting AI models with hardware sensors and microcontrollers for autonomous vehicles and smart cooling systems.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <span class="skill-tag">Python (Advanced)</span>
+                <span class="skill-tag">Machine Learning</span>
+                <span class="skill-tag">Deep Learning</span>
+                <span class="skill-tag">OpenCV</span>
+                <span class="skill-tag">Scikit-Learn</span>
+                <span class="skill-tag">Pandas & NumPy</span>
+                <span class="skill-tag">Socket Programming</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">Git/GitHub</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Featured Projects</h2>
+
+            <div class="project-card">
+                <h3>Real-time Object Detection</h3>
+                <p>Developed a high-performance computer vision application utilizing YOLO architecture for tracking multiple object classes in dynamic environments.</p>
+                <a href="https://github.com/your-username" class="btn">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Real Estate Price Prediction</h3>
+                <p>Engineered a regression engine using ensemble learning to estimate property values with optimized feature engineering.</p>
+                <a href="https://github.com/your-username" class="btn">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Amazon Reviews Sentiment Analysis</h3>
+                <p>Designed an NLP pipeline to classify consumer sentiment using NLTK and automated feedback categorization.</p>
+                <a href="https://github.com/your-username" class="btn">View Project</a>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Let's Connect</h2>
+            <div class="contact-box">
+                <p>I am currently open to new opportunities and collaborations. Whether you have a question or just want to say hi, my inbox is always open!</p>
+                <div class="contact-links">
+                    <a href="https://www.linkedin.com/in/abdullah-kamell" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/your-username" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:abdullahkamel838@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+                <p style="margin-top: 20px;">Phone: 01153594933</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Designed & Built by Abdullah Kamel &copy; 2026</p>
+        </footer>
+    </div>
+
+</body>
+</html>
